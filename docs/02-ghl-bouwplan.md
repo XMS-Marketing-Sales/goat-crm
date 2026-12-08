@@ -23,21 +23,17 @@ Doel: GHL wordt het hoofdsysteem en de database. Het team werkt rechtstreeks in 
 
 ## 2. Pipeline
 
-**Voorstel: één pipeline `GE | Sales`**, zodat de funnel- en conversierapporten van GHL in één keer kloppen:
+**Beslist (8 december 2026): drie pipelines, zoals in GOAT.**
 
-1. New Leads
-2. Returning Client
-3. Call Attempts
-4. Follow Up
-5. Hot Leads
-6. Intake Booked
-7. Intake Follow Up
-8. Infotrip Booked
-9. Infotrip Follow Up
-10. Sold *(status Won, waarde = verkoopprijs)*
+| Pipeline | Fases |
+|---|---|
+| `GE \| Call` | New Leads → Returning Client → Call Attempts → Follow Up → Hot Leads |
+| `GE \| Intake` | Intake Booked → Follow Up |
+| `GE \| Infotrip` | Trip Booked → Follow Up → Sold *(status Won, waarde = verkoopprijs)* |
 
+Een lead heeft altijd één open opportunity. Bij de overgang (afspraak geboekt, infotrip geboekt) verplaatst een workflow de opportunity naar de volgende pipeline.
 "Lost" is geen fase maar de opportunity-status **Lost**, met een verplichte verliesreden.
-Alternatief: drie pipelines zoals in GOAT (Call, Intake, Infotrip). Dat geeft drie aparte boards, maar dan heeft de funnel het moeilijker.
+Funnelrapportage over de drie pipelines heen: via de velden "Intake geboekt op", "Infotrip geboekt op" en "Sold op" (datum), zodat elke stap meetelt, ook als de opportunity al verder is.
 
 ## 3. Custom fields
 
